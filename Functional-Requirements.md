@@ -7,7 +7,7 @@ For the RPDR collection, it's our hope that these functions will enable resource
 * Title
 * Creator
 * Contributor
-* Queen name
+* Queen name (linked to performer's given name)
 * Local and global identifiers (ex. RPDR.2017.01 or ISBN)
 
 ## Limit by:
@@ -28,3 +28,9 @@ For the RPDR collection, it's our hope that these functions will enable resource
 * Genre
 * Season of *RuPaul's Drag Race* (where applicable)
 * Subject (both standard and local vocabularies)
+
+We anticipate these functional requirements will enable users to better search and use our data for their work. 
+
+![You betta work](http://ww2.kqed.org/pop/wp-content/uploads/sites/12/2016/10/rupaul-you-better-work.gif)
+
+You betta work, functional requirements! 
