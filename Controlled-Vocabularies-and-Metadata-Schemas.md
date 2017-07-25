@@ -1,3 +1,5 @@
+## Werk that Metadata, Hunty: Vocabularies and Schemas
+
 We chose to use controlled vocabularies and encoding schemas that should be familiar to MARC catalogers in our metadata schema. We hope that familiarity with these resources will help make RPDR metadata creation easier and quicker. We also, however, found that the vocabularies and encoding schemas we chose helped to refine our metadata and make it more useable. 
 
 ### **MARC Relator Codes and MARC Country Codes**
