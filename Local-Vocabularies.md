@@ -8,19 +8,19 @@ Many drag queens perform under stage names which often have bawdy or comedic sub
 
 For that reason, we are creating a list of authoritative drag queen names and given names for these specialized fields in our metadata. Since the Queen Names are often stage names, they are not listed last name first; instead, they are listed in the way that they are commonly used in Drag Race (and the way in which our users will likely search). This also allows optimal representation of perforing names that are puns or phrases, as well as performers like Drag Race Season 8 winner "Bob The Drag Queen," whose have names that cannot be represented as Last Name, First Name. For instance, the queen below is **Alyssa Edwards** in our queen name vocabulary. 
 
-![Alyssa Edwards](https://queerty-web-1.queerty.com/content/docs/2014/12/Alyssa-Edwards-RuPauls-Drag-Race-Season-5-glass-of-wine.jpg)
+![Alyssa Edwards](http://media.tumblr.com/b5f627aa37d00426cc104f7da18f1fee/tumblr_inline_mr0rvtQuF11qz4rgp.gif)
 
 But the same performer is listed as **Johnson, Justin, 1980-** in our given name vocabulary. 
 
-![Justin Johnson](https://pbs.twimg.com/profile_images/579761513201844225/4Ne1M8jK.jpg)
+![Justin Johnson](http://blog.chron.com/tubular/wp-content/blogs.dir/1943/files/texas-rupauls-drag-race-star-alyssa-edwards/tumblr_mojdh2oay81qf73hco1_500.gif)
 
 Some performers, such as Chad Michaels, do not use a different name when they perform. In these cases, their names are still both represented in both lists. So this is **Chad Michaels** the drag queen...
 
-![Chad Michaels in drag](http://www.newnownext.com/wp-content/uploads/2014/02/Screen-Shot-2014-02-17-at-11.59.26-PM.png)
+![Chad Michaels in drag](https://media.giphy.com/media/6sM8FyCgecOSA/giphy.gif)
 
 ...and this is **Michaels, Chad (performer)**.
 
-![Chad Michaels out of drag](http://31.media.tumblr.com/tumblr_m295ziV6nw1qicn50o1_400.png)
+![Chad Michaels out of drag](https://media.giphy.com/media/TTOKW1KbIIq2s/giphy.gif)
 
 ### Drag Terms
 
