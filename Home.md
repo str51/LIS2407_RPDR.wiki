@@ -1,5 +1,7 @@
 # Welcome to the LIS2407_RPDR wiki, squirrelfriends!
 
+![Drag Race Logo](http://www.ogilvy.com/wp-content/uploads/2015/05/drag-race-title.jpg)
+
 ## The Library Is Open!: Introduction to the Collection
 
 The collection focuses on items related to long-running TV series RuPaul's Drag Race (RPDR). There is
