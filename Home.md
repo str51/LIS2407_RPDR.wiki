@@ -1,6 +1,6 @@
 # Welcome to the LIS2407_RPDR wiki, squirrelfriends!
 
-## Introduction to the RuPaul's Drag Race Collection.
+## The Library Is Open!: Introduction to the Collection
 
 The collection focuses on items related to long-running TV series RuPaul's Drag Race (RPDR). There is
 ample fan material on the web, commercial material available from the show, and academic research on
@@ -10,7 +10,7 @@ puzzling. This collection is best suited to an institution with a large body of 
 resource could be of use to researchers, instructors, and students in women's, gender, and sexuality
 studies programs, as well as related fields like anthropology, sociology, and media studies.
 
-Follow the links below for more information on our collection's metadata and application profile. 
+Sashay to the links below for more information on our collection's metadata and application profile. 
 * [[Controlled Vocabularies and Metadata Schemas]]
 * [[Local Vocabularies]]
 * [[Notes on Developing our Drag Race Schema]] 
