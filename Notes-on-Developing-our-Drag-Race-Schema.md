@@ -1,4 +1,4 @@
-![The Library Is Open](https://fierceblackqueen.files.wordpress.com/2012/03/library_is_open.jpg)
+![The Library Is Open](http://media.riffsy.com/images/a28e1d9c7e2447f58fb4e3aeebc33eb0/tenor.gif)
 
 As we worked to develop our local metadata schema for the RuPaul's Drag Race collection, we examined several existing metadata schemas, including Dublin Core, MODS, VRACore, and PBCore. Ultimately MODS was the most helpful, given the many electronic, web-based, and 3-D objects in the RPDR collection.
 
