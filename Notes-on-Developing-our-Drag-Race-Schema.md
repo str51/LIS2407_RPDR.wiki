@@ -1,4 +1,4 @@
-## You Betta Work: Finding a base schema for the RuPaul's Drag Race Collection
+![The Library Is Open](https://fierceblackqueen.files.wordpress.com/2012/03/library_is_open.jpg)
 
 As we worked to develop our local metadata schema for the RuPaul's Drag Race collection, we examined several existing metadata schemas, including Dublin Core, MODS, VRACore, and PBCore. Ultimately MODS was the most helpful, given the many electronic, web-based, and 3-D objects in the RPDR collection.
 
