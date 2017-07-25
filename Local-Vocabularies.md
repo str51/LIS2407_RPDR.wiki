@@ -8,7 +8,11 @@ Many drag queens perform under stage names which often have bawdy or comedic sub
 
 For that reason, we are creating a list of authoritative drag queen names and given names for these specialized fields in our metadata. Since the Queen Names are often stage names, they are not listed last name first; instead, they are listed in the way that they are commonly used in Drag Race (and the way in which our users will likely search). This also allows optimal representation of perforing names that are puns or phrases, as well as performers like Drag Race Season 8 winner "Bob The Drag Queen," whose have names that cannot be represented as Last Name, First Name. For instance, the queen below is **Alyssa Edwards** in our queen name vocabulary. 
 
+![Alyssa Edwards](https://queerty-web-1.queerty.com/content/docs/2014/12/Alyssa-Edwards-RuPauls-Drag-Race-Season-5-glass-of-wine.jpg)
+
 But the same performer is listed as **Johnson, Justin, 1980-** in our given name vocabulary. 
+
+![Justin Johnson](https://pbs.twimg.com/profile_images/579761513201844225/4Ne1M8jK.jpg)
 
 Some performers, such as Chad Michaels, do not use a different name when they perform. In these cases, their names are still both represented in both lists. So this is **Chad Michaels** the drag queen...
 
