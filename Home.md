@@ -1,4 +1,4 @@
-# Welcome to the LIS2407_RPDR wiki!
+# Welcome to the LIS2407_RPDR wiki, squirrelfriends!
 
 ## Introduction to the RuPaul's Drag Race Collection.
 
