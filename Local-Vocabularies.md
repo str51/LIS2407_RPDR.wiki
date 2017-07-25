@@ -16,7 +16,11 @@ But the same performer is listed as **Johnson, Justin, 1980-** in our given name
 
 Some performers, such as Chad Michaels, do not use a different name when they perform. In these cases, their names are still both represented in both lists. So this is **Chad Michaels** the drag queen...
 
+![Chad Michaels in drag](http://www.newnownext.com/wp-content/uploads/2014/02/Screen-Shot-2014-02-17-at-11.59.26-PM.png)
+
 ...and this is **Michaels, Chad (performer)**.
+
+![Chad Michaels out of drag](http://31.media.tumblr.com/tumblr_m295ziV6nw1qicn50o1_400.png)
 
 ### Drag Terms
 
