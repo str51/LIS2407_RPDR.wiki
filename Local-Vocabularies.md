@@ -1,3 +1,5 @@
+## Eleganza Extravaganza!: Developing Local Vocabularies for RuPaul's Drag Race. 
+
 We will continue to develop local vocabularies to enrich metadata about objects in the RuPaul's Drag Race collection. Each specialized vocabulary is described below with examples. 
 
 ### Queen Name/Given Name
