@@ -4,7 +4,7 @@
 
 ## Introduction to the Collection
 
-The collection focuses on items related to long-running TV series RuPaul's Drag Race (RPDR). There is
+The collection focuses on items related to the long-running TV series RuPaul's Drag Race (RPDR). There is
 ample fan material on the web, commercial material available from the show, and academic research on
 drag and Drag Races. However, to our knowledge no institution is collecting or making that material
 searchable for scholarship and teaching. As a pop-culture icon, the absence of an archive to RuPaul is
