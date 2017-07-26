@@ -33,4 +33,4 @@ We anticipate these functional requirements will enable users to better search a
 
 ![You betta work](http://ww2.kqed.org/pop/wp-content/uploads/sites/12/2016/10/rupaul-you-better-work.gif)
 
-You betta work, functional requirements! 
+You betta work, functional requirements, so our patrons and researchers don't have to!
