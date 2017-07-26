@@ -22,6 +22,8 @@ Some performers, such as Chad Michaels, do not use a different name when they pe
 
 ![Chad Michaels out of drag](https://media.giphy.com/media/TTOKW1KbIIq2s/giphy.gif)
 
+The queen name and given name are linked in our metadata, as well. 
+
 ### Drag Terms
 
 While LCSH terms are useful, many distinct concepts in gay lingo or drag culture are difficult to represent only using terms from LC Authorities. For instance, the closest LCSH term to "Drag Queen" is "Female Impersonator," even though "Drag Shows" is an authorized LC term. Additionally, terms like "reading," which refers to the practice of lobbing good natured and humorous - but often true - insults at another person or drag queen, are hard to represent through LC Authorities in ways that will be easily-understood by our target audience. The closest item in LC Authorities we could find to "reading" was "Invective." While "Invective" may technically represent "reading," it is unlikely to be useful for patrons familiar with drag lingo. Therefore, we are keeping a list of drag terms along with a corresponding LC subject term for our metadata. The LC terms will be incorporated into <mods:topic> while the corresponding Drag Race-specific terms will be included in <rpdr:rpdrSubject>. 
