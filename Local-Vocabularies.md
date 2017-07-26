@@ -26,6 +26,10 @@ Some performers, such as Chad Michaels, do not use a different name when they pe
 
 While LCSH terms are useful, many distinct concepts in gay lingo or drag culture are difficult to represent only using terms from LC Authorities. For instance, the closest LCSH term to "Drag Queen" is "Female Impersonator," even though "Drag Shows" is an authorized LC term. Additionally, terms like "reading," which refers to the practice of lobbing good natured and humorous - but often true - insults at another person or drag queen, are hard to represent through LC Authorities in ways that will be easily-understood by our target audience. The closest item in LC Authorities we could find to "reading" was "Invective." While "Invective" may technically represent "reading," it is unlikely to be useful for patrons familiar with drag lingo. Therefore, we are keeping a list of drag terms along with a corresponding LC subject term for our metadata. The LC terms will be incorporated into <mods:topic> while the corresponding Drag Race-specific terms will be included in <rpdr:rpdrSubject>. 
 
+![](https://media.giphy.com/media/4jcLV8If0NYTC/giphy.gif)
+
+_Above: Bianca Del Rio, winner of RPDR Season 6, reads a fellow competitor_
+
 ### RPDR Season
 
 While RPDR season could be included in several ways in our MODS-based schema, there is ample possibility for inconsistencies. Some items, such as performances or writing by Drag Race participants that occurred before or after Drag Race, might not otherwise be described using the performer's Drag Race season. In all cases, though, researchers and fans will benefit from limiting or refining searches based on events or queens who participated in a specific season. This item is structured with a descriptor ("Season" or "All-Stars") followed by a numeral indicating the season number. 
