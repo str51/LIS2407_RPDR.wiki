@@ -19,4 +19,4 @@ Sashay to the links below for more information on our collection's metadata and 
 * [[Functional Requirements]]
 * [[Application Profile Table]]
 
-We have also uploaded our schema as an .xsd file and metadata records for 14 items as .xml files to this instance of GitHub. 
+We have also uploaded our [schema](https://github.com/str51/LIS2407_RPDR/blob/master/rpdr_schema.xsd) to this instance of GitHub. In addition, we've uploaded [sample records for 14 objects](https://github.com/str51/LIS2407_RPDR/wiki/Sample-Records-in-RPDR-Schema) as well as [two records crosswalked to Dublin Core](https://github.com/str51/LIS2407_RPDR/wiki/Sample-records-crosswalked-to-Dublin-Core). 
