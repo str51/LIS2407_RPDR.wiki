@@ -14,7 +14,7 @@ studies programs, as well as related fields like anthropology, sociology, and me
 
 Sashay to the links below for more information on our collection's metadata and application profile. 
 * [[Users]]
-* [[Controlled Vocabularies and Metadata Schemas]]
+* [[Controlled Vocabularies and Encoding Schemes]]
 * [[Local Vocabularies]]
 * [[Notes on Developing our Drag Race Schema]] 
 * [[Functional Requirements]]
