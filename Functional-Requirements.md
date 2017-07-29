@@ -20,6 +20,7 @@ For the RPDR collection, it's our hope that these functions will enable resource
 ## Browse by:
 
 * Queen name (linked to performer's given name)
+* Season of *RuPaul's Drag Race* (where applicable)
 * Subject (both standard and local vocabularies)
 
 ## Facet by:
