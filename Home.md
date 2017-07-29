@@ -13,6 +13,7 @@ resource could be of use to researchers, instructors, and students in women's, g
 studies programs, as well as related fields like anthropology, sociology, and media studies.
 
 Sashay to the links below for more information on our collection's metadata and application profile. 
+* [[Users]]
 * [[Controlled Vocabularies and Metadata Schemas]]
 * [[Local Vocabularies]]
 * [[Notes on Developing our Drag Race Schema]] 
